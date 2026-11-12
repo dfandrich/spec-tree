@@ -249,12 +249,10 @@ class PackageProcessor:
         print(f'<h1>Spec URL Check Report as of {time.strftime("%Y-%m-%d")}</h1>')
         print(textwrap.dedent(f"""
             {len(self.result)} URLs were checked<br />
-            {len([x for x in self.result
-                    if x.status != UrlStatus.VALID])} URLs were bad<br />
-            {len([x for x in self.result
-                    if (m := URL_MATCH_RE.match(x.url))
-                        and m.group(1).lower() not in ('https', 'ftps')
-                 ])} URLs were insecure<br />"""))
+            {len([x for x in self.result if x.status != UrlStatus.VALID])} URLs were bad<br />
+            {len([x for x in self.result if (m := URL_MATCH_RE.match(x.url))
+                  and m.group(1).lower() not in ('https', 'ftps')
+                  ])} URLs were insecure<br />"""))
 
         print(textwrap.dedent("""
             <br />

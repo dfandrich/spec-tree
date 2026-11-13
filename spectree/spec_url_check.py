@@ -34,7 +34,6 @@ from urllib.parse import quote
 
 from spectree import spectree
 
-
 # Match what looks like an actual URL
 URL_MATCH_RE = re.compile(r'([a-zA-Z][-+.a-zA-Z0-9]*)://')
 

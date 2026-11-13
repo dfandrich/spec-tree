@@ -21,7 +21,6 @@ import stat
 import subprocess
 from logging import debug, error, info
 
-
 # Default glob pattern to match local .srpm files
 LOCAL_PACKAGE_GLOB = '*'
 

@@ -33,7 +33,6 @@ from typing import Optional, TypeVar
 
 from spectree import spectree
 
-
 # Parallelize spec parsing with a bit more than the number of available cores
 PARALLEL_THREADS = int(1.5 * len(os.sched_getaffinity(0)))
 

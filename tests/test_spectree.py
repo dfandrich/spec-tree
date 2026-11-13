@@ -2,9 +2,9 @@
 
 # flake8: noqa: D102
 
-from dataclasses import dataclass
 import stat
 import unittest
+from dataclasses import dataclass
 from unittest import mock
 
 from .context import spectree  # noqa: F401
